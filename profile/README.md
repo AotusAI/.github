@@ -1,52 +1,42 @@
 <div align="center">
-  <a href="https://aotus.ai/"><img src="https://aotus.ai/android-chrome-192x192.png" width="96" height="96" alt="Aotus logo"></a>
-  <h1>Aotus</h1>
-  <p><strong>Code that keeps moving.</strong></p>
-  <p>An IDE, a CLI, and cloud agents that plan, design, and build with you by day<br>and keep working after you close the laptop.</p>
-  <p>
-    <a href="https://aotus.ai/download"><strong>Download Aotus</strong></a> ·
-    <a href="https://aotus.ai/docs">Documentation</a> ·
-    <a href="https://marketplace.aotus.ai/">Marketplace</a> ·
-    <a href="https://aotus.ai/changelog">Changelog</a>
-  </p>
-  <p>macOS · Windows · Linux</p>
+  <a href="https://aotus.ai/"><img src="https://aotus.ai/android-chrome-192x192.png" width="80" height="80" alt="Aotus logo"></a>
+  <h1>Aotus — Code that keeps moving.</h1>
+  <p>Build with an agent in your editor or terminal. Give the cloud agent a task and a test before you sign off.<br>In the morning, review the diff and see what passed.</p>
+  <p><a href="https://aotus.ai/download"><strong>Download Aotus</strong></a> · <a href="https://aotus.ai/docs">Read the docs</a> · <a href="https://marketplace.aotus.ai/">Explore the Marketplace</a></p>
+  <p><sub>macOS · Windows · Linux</sub></p>
+  <a href="https://aotus.ai/night-shift"><img src="./assets/day-to-night.svg" width="880" alt="Example Night Shift run: queue a fix for flaky checkout tests before signing off, with npm test as the acceptance check. Review a draft pull request with passing checks the next morning."></a>
 </div>
 
----
+## Build by day. Hand off at night.
 
-## Work where you work
+**01 / Stay in your workflow.** Use the [Aotus IDE](https://aotus.ai/ide), a VS Code-compatible editor, or the [Aotus CLI](https://aotus.ai/cli) in your terminal and CI. The [Code Agent](https://aotus.ai/code-agent) proposes a plan, makes changes across files, and runs checks. Use [Agent Manager](https://aotus.ai/agent-manager) to follow parallel runs across projects.
 
-| Product | What it does |
+**02 / Edit what actually ships.** [Design Mode](https://aotus.ai/design) puts your own components and design tokens on the canvas. Change the UI directly or describe what you want, then promote the change to a pull request.
+
+**03 / Give the next task a finish line.** With [Night Shift](https://aotus.ai/night-shift), queue a cloud task with a command that can verify the result. Start with something small enough to review in one pull request:
+
+```sh
+aotus night add "Fix the flaky checkout tests" --done-when "npm test"
+```
+
+[Capuchin 2.0](https://aotus.ai/capuchin) is built for long, multi-step coding runs. [Auto](https://aotus.ai/auto) can pick a model for each step.
+
+## Build on Aotus
+
+GitHub is home to the **Go SDK** and the public source for Aotus plugins, skills, starters, and design adapters. Start with the repo that fits what you want to build:
+
+| I want to… | Start here |
 | :--- | :--- |
-| **[Aotus IDE](https://aotus.ai/ide)** | Work in a VS Code-compatible editor where the agent can propose a plan, edit across files, and run your checks. |
-| **[Code Agent](https://aotus.ai/code-agent)** | Delegate a task, comment on the plan, watch commands run, and review or undo the changes. |
-| **[Aotus CLI](https://aotus.ai/cli)** | Run the agent interactively in your terminal or headlessly in CI, with permission modes and a cost ceiling. |
-| **[Agent Manager](https://aotus.ai/agent-manager)** | Start, monitor, and review parallel agents across projects, whether they run locally, over SSH, or in the cloud. |
+| **Embed the agent in a Go tool** | [Aotus Go SDK](https://github.com/AotusAI/aotus-go) runs your local CLI and lets your application approve or deny tool calls. |
+| **Give the agent a repeatable workflow** | [Core Skills](https://github.com/AotusAI/core-skills), [Code Review](https://github.com/AotusAI/code-review), and [Test Writer](https://github.com/AotusAI/test-writer). |
+| **Work on a real UI** | [Design Studio](https://github.com/AotusAI/design-studio), [Night Shift design templates](https://github.com/AotusAI/night-design), and adapters for [Next.js](https://github.com/AotusAI/design-nextjs), [React + Vite](https://github.com/AotusAI/design-react-vite), and [WordPress block themes](https://github.com/AotusAI/design-wordpress-block). |
+| **Start a project or write a plugin** | [Starters](https://github.com/AotusAI/starters) for project recipes and [Plugin Dev](https://github.com/AotusAI/plugin-dev) for authoring guidance. |
+| **Build with MonkeysLegion** | The [PHP API starter recipe](https://github.com/AotusAI/monkeyslegion) is based on the upstream [MonkeysLegion Skeleton](https://github.com/MonkeysCloud/MonkeysLegion-Skeleton). Pair it with the [MonkeysLegion design adapter](https://github.com/AotusAI/design-monkeyslegion). |
 
-## From the canvas to the morning review
-
-- **[Design Mode](https://aotus.ai/design)** lets you work on a canvas backed by your real components and design tokens. Edit by hand or ask the agent for a change, then promote it to a pull request.
-- **[Night Shift](https://aotus.ai/night-shift)** runs queued tasks in the cloud. Give each task a clear finish line, such as a test that should pass, then review the results and proposed changes when you’re back.
-- **[Capuchin 2.0](https://aotus.ai/capuchin)** is Aotus’s model for long, multi-step coding tasks. **[Auto](https://aotus.ai/auto)** can choose a model for each step.
-
-## Explore the public repositories
-
-This organization hosts the **Go SDK** and source for Aotus **plugins, skills, starters, and framework adapters**. Browse the repositories for source and examples, and check the [Marketplace](https://marketplace.aotus.ai/) for available releases.
-
-| Start here | What you’ll find |
-| :--- | :--- |
-| **[Aotus Go SDK](https://github.com/AotusAI/aotus-go)** | Run the locally installed Aotus CLI from Go and approve or refuse tool calls from your application. |
-| **[Core Skills](https://github.com/AotusAI/core-skills)** · **[Plugin Dev](https://github.com/AotusAI/plugin-dev)** | Shared language and framework skills, plus guidance for authoring and validating plugins. |
-| **[Design Studio](https://github.com/AotusAI/design-studio)** · **[Night Shift Design](https://github.com/AotusAI/night-design)** | UI planning and review, plus task templates for responsive layouts, accessibility, dark mode, and more. |
-| **[Design for Next.js](https://github.com/AotusAI/design-nextjs)** · **[Design for WordPress](https://github.com/AotusAI/design-wordpress-block)** | Framework-specific Design Mode adapters for Next.js and WordPress block themes. |
-| **[MonkeysLegion](https://github.com/AotusAI/monkeyslegion)** · **[Design for MonkeysLegion](https://github.com/AotusAI/design-monkeyslegion)** | A PHP API starter recipe based on the upstream [MonkeysLegion Skeleton](https://github.com/MonkeysCloud/MonkeysLegion-Skeleton), alongside a Design Mode adapter for the framework. |
-| **[Starters](https://github.com/AotusAI/starters)** · **[Test Writer](https://github.com/AotusAI/test-writer)** · **[Accessibility](https://github.com/AotusAI/accessibility)** | Starter recipes and workflow plugins for building, testing, and reviewing software. |
-
-[Browse all AotusAI repositories →](https://github.com/orgs/AotusAI/repositories)
+[Browse all repositories →](https://github.com/orgs/AotusAI/repositories) · [Find available releases in the Marketplace →](https://marketplace.aotus.ai/)
 
 ---
 
 <div align="center">
-  <strong>Give Aotus a real task. Review the diff.</strong><br>
-  <a href="https://aotus.ai/download">Get Aotus</a> · <a href="https://aotus.ai/docs">Read the docs</a> · <a href="https://aotus.ai/support">Get support</a>
+  <a href="https://aotus.ai/">aotus.ai</a> · <a href="https://aotus.ai/changelog">Changelog</a> · <a href="https://aotus.ai/support">Support</a>
 </div>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-labelledby="title desc">
+  <title id="title">Aotus: from the last task to the morning review</title>
+  <desc id="desc">An illustrated workflow. At 6:42 pm, queue a task to fix flaky checkout tests with npm test as the acceptance check. At 8:05 am, review a draft pull request with the checks passed.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="55%">
+      <stop stop-color="#0C111D"/>
+      <stop offset=".55" stop-color="#191633"/>
+      <stop offset="1" stop-color="#2D1A28"/>
+    </linearGradient>
+    <linearGradient id="horizon">
+      <stop stop-color="#6C5CE7"/>
+      <stop offset=".5" stop-color="#A790FF"/>
+      <stop offset="1" stop-color="#FB923C"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 0 24 V 0 H 24" fill="none" stroke="#E3D7FF" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="frame"><rect width="880" height="320" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="880" height="320" fill="url(#background)"/>
+    <rect width="880" height="320" fill="url(#grid)"/>
+    <circle cx="780" cy="255" r="99" fill="none" stroke="#FB923C" stroke-opacity=".19"/>
+    <circle cx="780" cy="255" r="132" fill="none" stroke="#FB923C" stroke-opacity=".12"/>
+    <circle cx="780" cy="255" r="164" fill="none" stroke="#FB923C" stroke-opacity=".08"/>
+    <path d="M0 284 H880" stroke="url(#horizon)" stroke-width="2"/>
+    <path d="M366 161 H514" stroke="url(#horizon)" stroke-width="2" stroke-dasharray="5 5"/>
+    <circle cx="440" cy="161" r="22" fill="#191633" stroke="#B09DFF"/>
+    <path d="M431 161h17m-7-7 7 7-7 7" fill="none" stroke="#E4DBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x=".5" y=".5" width="879" height="319" rx="21.5" fill="none" stroke="#A790FF" stroke-opacity=".34"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1">
+    <text x="40" y="61" fill="#C9BAFF">01 / 6:42 PM</text>
+    <text x="514" y="61" fill="#FFC08F">02 / 8:05 AM</text>
+  </g>
+  <rect x="40.5" y="83.5" width="325" height="154" rx="14" fill="#101528" stroke="#8575D2"/>
+  <rect x="514.5" y="83.5" width="325" height="154" rx="14" fill="#181525" stroke="#A27678"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-weight="700">
+    <text x="62" y="116" font-size="12" fill="#BDAAFF" letter-spacing="1.5">NIGHT SHIFT / QUEUED</text>
+    <text x="536" y="116" font-size="12" fill="#FFC08F" letter-spacing="1.5">MORNING DIGEST / READY</text>
+    <text x="62" y="199" font-size="14" fill="#C9D1E6">Done when: npm test</text>
+    <text x="556" y="199" font-size="14" fill="#72E3B7">Checks passed</text>
+  </g>
+  <g font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="750" fill="#FFFFFF">
+    <text x="62" y="156">Fix flaky checkout tests</text>
+    <text x="536" y="156">Review the draft PR</text>
+  </g>
+  <path d="m537 194 4 4 8-9" fill="none" stroke="#72E3B7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
